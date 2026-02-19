@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spanglish Events</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="logo">Spanglish Events</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#host">Host</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <h1>Discover the Best Events in Medellín</h1>
+    <p>Social, cultural, wellness, and language experiences for locals and travelers.</p>
+    <div class="hero-buttons">
+      <button onclick="document.getElementById('events').scrollIntoView({behavior: 'smooth'})">Explore Events</button>
+      <button onclick="document.getElementById('host').scrollIntoView({behavior: 'smooth'})">Host an Event</button>
+    </div>
+  </section>
+
+  <!-- EVENTS SECTION -->
+  <section id="events" class="events-section">
+    <h2>Upcoming Events</h2>
+    <div class="event-grid">
+      <div class="event-card">
+        <div class="event-date"><span>APR</span><strong>28</strong></div>
+        <div class="event-details">
+          <h3>Sunset Language Exchange</h3>
+          <p>Connect with locals and travelers while practicing Spanish & English.</p>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-date"><span>MAY</span><strong>02</strong></div>
+        <div class="event-details">
+          <h3>Salsa & Social Night</h3>
+          <p>Learn salsa basics and meet new friends in a vibrant setting.</p>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-date"><span>MAY</span><strong>05</strong></div>
+        <div class="event-details">
+          <h3>Weekend Coffee Meetup</h3>
+          <p>Relax and network with expats and locals in a cozy cafe.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOST SECTION -->
+  <section id="host" class="host-section">
+    <h2>Host Your Event</h2>
+    <p>This is a placeholder where organizers can submit event details and manage events. In a real project, a form or dashboard would be here.</p>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="info-section">
+    <h2>Why Join Spanglish Events?</h2>
+    <div class="info-cards">
+      <div class="info-card">🌎 Connect with locals & expats</div>
+      <div class="info-card">🎉 Participate in unique events</div>
+      <div class="info-card">💡 Learn languages & culture</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Spanglish Events | Contact: hello@spanglishevents.com</p>
+  </footer>
+
+</body>
+</html>
